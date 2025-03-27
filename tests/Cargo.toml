@@ -29,7 +29,7 @@ jmap-client = { git = "https://github.com/stalwartlabs/jmap-client", features = 
 mail-parser = { git = "https://github.com/stalwartlabs/mail-parser", features = ["full_encoding", "serde_support", "ludicrous_mode"] } 
 tokio = { version = "1.23", features = ["full"] }
 tokio-rustls = { version = "0.24.0"}
-rustls = "0.21.0"
+rustls = "0.21.11"
 rustls-pemfile = "1.0"
 csv = "1.1"
 rayon = { version = "1.5.1" }
