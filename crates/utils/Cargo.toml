@@ -5,7 +5,7 @@ edition = "2021"
 resolver = "2"
 
 [dependencies]
-rustls = "0.21.0"
+rustls = "0.21.11"
 rustls-pemfile = "1.0"
 tokio = { version = "1.23", features = ["net", "macros"] }
 tokio-rustls = { version = "0.24.0"}
