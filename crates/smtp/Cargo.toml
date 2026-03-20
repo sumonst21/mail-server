@@ -22,9 +22,9 @@ mail-builder = { git = "https://github.com/stalwartlabs/mail-builder", features 
 smtp-proto = { git = "https://github.com/stalwartlabs/smtp-proto" }
 sieve-rs = { git = "https://github.com/stalwartlabs/sieve" } 
 ahash = { version = "0.8" }
-rustls = "0.21.0"
+rustls = "0.21.11"
 rustls-pemfile = "1.0"
-tokio = { version = "1.23", features = ["full"] }
+tokio = { version = "1.38", features = ["full"] }
 tokio-rustls = { version = "0.24.0"}
 webpki-roots = { version = "0.25"}
 hyper = { version = "1.0.0-rc.4", features = ["server", "http1", "http2"] }
@@ -51,7 +51,7 @@ num_cpus = "1.15.0"
 lazy_static = "1.4"
 whatlang = "0.16"
 imagesize = "0.12"
-idna = "0.4"
+idna = "0.5"
 decancer = "1.6.1"
 unicode-security = "0.1.0"
 infer = "0.15.0"
