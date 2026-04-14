@@ -11,4 +11,4 @@ ahash = { version = "0.8" }
 chrono = { version = "0.4"}
 
 [dev-dependencies]
-tokio = { version = "1.23", features = ["full"] }
+tokio = { version = "1.38", features = ["full"] }
