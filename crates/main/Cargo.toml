@@ -24,7 +24,7 @@ imap = { path = "../imap" }
 managesieve = { path = "../managesieve" }
 directory = { path = "../directory" }
 utils = { path = "../utils" }
-tokio = { version = "1.23", features = ["full"] }
+tokio = { version = "1.38", features = ["full"] }
 tracing = "0.1"
 
 [target.'cfg(not(target_env = "msvc"))'.dependencies]
